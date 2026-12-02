@@ -68,3 +68,7 @@ coverage.xml
 # Linux
 *.swp
 *.swo
+# Agentic runtime data
+.agentic/
+output.txt
+chroma/
