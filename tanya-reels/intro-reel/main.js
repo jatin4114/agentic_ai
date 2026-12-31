@@ -107,7 +107,7 @@ function subtitle(t) {
 // ---------------------------------------------------------------- overlay labels (screen space) ----
 const lab = (t, t0, t1) => t < t0 || t > t1 + .36 ? 0 : seg(t, t0, t0 + .5);
 function overlay(t) {
-  label(56 + exitX(t, 3.55), 214, [{ s: 'TANYA', size: 108, ink: T.red }, { s: 'WELCOME TO MY PAGE', size: 38, font: 'Archivo' }], lab(t, 1.0, 3.55), { rot: -.03 });
+  label(56 + exitX(t, 3.55), 214, [{ s: 'ADVOCATE TANYA', size: 100, ink: T.red }, { s: 'WELCOME TO MY PAGE', size: 38, font: 'Archivo' }], lab(t, 1.0, 3.55), { rot: -.03 });
   label(56, 214, [{ s: 'ADVOCATE TANYA', size: 100, ink: T.red }, { s: 'LAW · LEARNING · CAREERS', size: 36, font: 'Archivo' }], lab(t, 57.95, 99), { rot: -.03, shadowInk: T.blue });
 }
 ev(1.0, 'print'); ev(57.95, 'print', { v: .8 });
