@@ -1,0 +1,23 @@
+Tanya — Government Internships · credits
+
+Picture, music and sound are made in code for this reel. Third-party material:
+
+Fonts
+- Anton, by The Anton Project Authors. SIL Open Font License 1.1 (fonts/OFL-Anton.txt). https://github.com/google/fonts/tree/main/ofl/anton
+- Archivo Black, by The Archivo Black Project Authors. SIL Open Font License 1.1 (fonts/OFL-ArchivoBlack.txt). https://github.com/google/fonts/tree/main/ofl/archivoblack
+
+Music samples (all CC0 1.0, no attribution required; credited with thanks)
+- Vibraphone, marimba, glockenspiel, conga, shaker, hand claps: Versilian Community Sample Library (Versilian Studios), https://github.com/sgossner/VCSL
+- Trumpet (staccato, muted), contrabass: VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner), https://github.com/sgossner/VSCO-2-CE
+- Jazz double bass "Sneakybass": Karoryfer Samples, https://github.com/sfzinstruments
+The score itself is original, written for this reel.
+
+Guide voice (only in tanya-govt-internships_guide.mp4, not in the music or silent versions)
+- Kokoro-82M (hexgrad), voice af_heart, Apache License 2.0, run locally via kokoro-onnx (MIT).
+
+Code
+- Print engine (engine/pop.js) and render/mix tools from the Lemo-Opuscar library by Lemomo (LemoLab), MIT License.
+  https://github.com/lemomo-ai/lemo-opuscar — style followed: Pop Art.
+
+Sound effects: synthesised procedurally (no recordings).
+Images: none; every drawing is code. The institution buildings are original stylised illustrations; no photographs, logos or emblems are used.

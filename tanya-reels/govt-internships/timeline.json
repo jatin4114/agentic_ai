@@ -1,0 +1,36 @@
+{
+ "dur": 79.0,
+ "bpm": 120,
+ "lines": [
+  {"id": "l01", "t": 0.4}, {"id": "l02", "t": 6.1}, {"id": "l03", "t": 8.5}, {"id": "l04", "t": 21.6}, {"id": "l05", "t": 23.6},
+  {"id": "l06", "t": 36.5}, {"id": "l07", "t": 48.4}, {"id": "l08", "t": 59.5}, {"id": "l09", "t": 64.7}, {"id": "l10", "t": 74.2}
+ ],
+ "subs": [
+  {"t0": 0.4,  "t1": 2.7,  "text": "LAW STUDENTS!\nHave you ever wondered"},
+  {"t0": 2.7,  "t1": 5.9,  "text": "how to secure an internship\nat government institutions?"},
+  {"t0": 6.1,  "t1": 8.3,  "text": "If yes, this reel is for you!"},
+  {"t0": 8.5,  "t1": 11.95, "text": "Government internships are a great way\nto understand how law works"},
+  {"t0": 11.95, "t1": 15.1, "text": "beyond textbooks and gain\npractical exposure"},
+  {"t0": 15.1, "t1": 18.2, "text": "to legal research, policymaking,"},
+  {"t0": 18.2, "t1": 21.3, "text": "regulatory frameworks\nand governance."},
+  {"t0": 21.6, "t1": 23.5, "text": "But where do you start?"},
+  {"t0": 23.6, "t1": 26.9, "text": "Institutions like the\nMinistry of Law and Justice,"},
+  {"t0": 26.9, "t1": 29.4, "text": "Competition Commission of India,"},
+  {"t0": 29.4, "t1": 31.6, "text": "and Centre for Trade\nand Investment Law"},
+  {"t0": 31.6, "t1": 36.0, "text": "offer opportunities that law students\nshould actively explore."},
+  {"t0": 36.5, "t1": 38.7, "text": "Speaking from my own experience,"},
+  {"t0": 38.7, "t1": 42.6, "text": "I have had the opportunity to intern\nwith these institutions,"},
+  {"t0": 42.6, "t1": 45.9, "text": "and each experience helped me\nunderstand different dimensions"},
+  {"t0": 45.9, "t1": 48.1, "text": "of the legal profession."},
+  {"t0": 48.4, "t1": 51.4, "text": "My advice?\nKeep your CV updated,"},
+  {"t0": 51.4, "t1": 54.0, "text": "work on your research\nand drafting skills,"},
+  {"t0": 54.0, "t1": 57.2, "text": "regularly check official\ninternship notifications,"},
+  {"t0": 57.2, "t1": 59.3, "text": "and apply strategically."},
+  {"t0": 59.5, "t1": 62.1, "text": "And remember, don't wait\nuntil your final year"},
+  {"t0": 62.1, "t1": 64.4, "text": "to start building your profile."},
+  {"t0": 64.7, "t1": 69.0, "text": "Follow this page because I'll be sharing\ngovernment internship opportunities,"},
+  {"t0": 69.0, "t1": 71.5, "text": "application tips and\npractical guidance"},
+  {"t0": 71.5, "t1": 73.9, "text": "to help you get started!"},
+  {"t0": 74.2, "t1": 77.0, "text": "Let's build your\nlegal careers together!"}
+ ]
+}
