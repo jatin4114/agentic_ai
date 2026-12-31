@@ -9,7 +9,7 @@ The reel is 61 seconds, 1080×1920 (9:16), ready for Instagram Reels.
 | `tanya-intro_music.mp4` | Picture + original music + print sound effects, **no voice**. Music is already set low. | **Recording the voiceover on top.** This is the main one. |
 | `tanya-intro_silent.mp4` | Picture only, no sound. | If you'd rather use a trending Instagram audio with the voiceover. |
 | `tanya-intro_guide.mp4` | Same reel with a computer "guide voice" reading the script. | **Listening only**, to hear the pacing. Don't post this one. |
-| `poster.jpg` | "HEY! EVERYONE!" frame with the TANYA label. | Reel cover image. |
+| `poster.jpg` | "HEY! EVERYONE!" frame with the ADVOCATE TANYA label. | Reel cover image. |
 | `subtitles_en.srt` | The on-screen captions as a file. | Not needed for Instagram; the captions are already in the video. |
 
 ## When to say each line
